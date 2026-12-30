@@ -1,0 +1,33 @@
+The Barber House — asset credits
+
+Stock photography used as illustrative style and atmosphere examples.
+These are not photographs of this concept business or its customers.
+
+hero.jpg
+Kawê Rodrigues / Unsplash
+https://unsplash.com/photos/a-man-cutting-another-mans-hair-in-a-salon-JsiH9gv73n0
+
+gallery-cut.jpg
+Ato Aikins / Unsplash
+https://unsplash.com/photos/9ORXOd7g01s
+
+gallery-style.jpg
+Nathana Rebouças / Unsplash
+https://unsplash.com/photos/man-in-black-t-shirt-sitting-on-barber-chair-DKAztulZlbc
+
+Photo license https://unsplash.com/license
+Download date 2026-12-30.
+
+transformation.webp
+AI-generated with OpenAI image generation on 2026-12-30.
+Fictional same-subject before-and-after hairstyle concept. Not a real customer result.
+Original generated PNG retained locally. Browser format optimization may be applied.
+
+Barber tools, brand mark and interface icons
+Original SVG artwork created for this project with AI assistance.
+
+Manrope by Mikhail Sharanda and contributors
+https://github.com/sharanda/manrope
+SIL Open Font License. Included at fonts/OFL.txt.
+
+Georgia uses the visitor's installed system font. Font files are not distributed.

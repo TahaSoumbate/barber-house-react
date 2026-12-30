@@ -1,0 +1,48 @@
+{
+  "tested_at": "2026-12-30T19:08:27.165942",
+  "url": "http://127.0.0.1:4174",
+  "browsers": {
+    "chromium": {
+      "widths": [
+        320,
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "zoom_reflow_equivalent": "720 CSS px",
+      "booking_and_persistence": "passed",
+      "recovery": "passed",
+      "gallery_and_keyboard_comparison": "passed",
+      "mobile_menu": "passed",
+      "console_errors": [],
+      "failed_responses": [],
+      "accessibility_audit_widths": [
+        390,
+        1440
+      ],
+      "accessibility_violations": []
+    },
+    "firefox": {
+      "widths": [
+        320,
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "zoom_reflow_equivalent": "720 CSS px",
+      "booking_and_persistence": "passed",
+      "recovery": "passed",
+      "gallery_and_keyboard_comparison": "passed",
+      "mobile_menu": "passed",
+      "console_errors": [],
+      "failed_responses": [],
+      "accessibility_audit_widths": [
+        390,
+        1440
+      ],
+      "accessibility_violations": []
+    }
+  }
+}
